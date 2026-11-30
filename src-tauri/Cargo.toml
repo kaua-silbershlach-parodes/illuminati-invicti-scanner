@@ -1,7 +1,7 @@
 [package]
 name = "invicti-scanner-foreign"
-version = "1.0.3"
-description = "Invicti Scanner Foreign desktop base (Rust/Tauri + system WebView) with signed GitHub auto-updates and an Elixir sidecar slot, by A Elite Estrangeira."
+version = "1.0.0"
+description = "Illuminati Invicti Scanner desktop base (Rust/Tauri + system WebView) with signed GitHub auto-updates and an Elixir sidecar slot, by A Elite Estrangeira."
 edition = "2021"
 
 [lib]
