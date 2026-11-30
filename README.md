@@ -1,5 +1,5 @@
 # illuminati-invicti-scanner
-Interface Personalized From A Elite Estrangeira With API Acunetix Invicti R$10.000.000 / US$1.000.000, need the oficial API Acunetix Invicit, to you can user the interface template.
+Installable module for the A Elite Estrangeira Institute: our own interface supporting the official Acunetix Invicti API. It loads inside the Institute and requires the official API to work.
 
 - `GET /users`
 - `POST /users`
