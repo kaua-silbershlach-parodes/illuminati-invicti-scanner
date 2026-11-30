@@ -11,6 +11,19 @@ pub fn run() {
                         .build(),
                 )?;
             }
+            // Backend-only auto-update: check on startup, install and restart
+            // without any UI button.
+            let handle = app.handle().clone();
+            tauri::async_runtime::spawn(async move {
+                use tauri_plugin_updater::UpdaterExt;
+                if let Ok(updater) = handle.updater() {
+                    if let Ok(Some(update)) = updater.check().await {
+                        if update.download_and_install(|_, _| {}, || {}).await.is_ok() {
+                            handle.restart();
+                        }
+                    }
+                }
+            });
             Ok(())
         })
         .run(tauri::generate_context!())
